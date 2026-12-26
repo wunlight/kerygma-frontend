@@ -1,0 +1,42 @@
+@layer components {
+  .badge {
+    --badge-color: var(--color-zinc-800);
+    --badge-background: var(--color-zinc-100);
+
+    @apply inline-flex items-center justify-center gap-1
+      rounded-md px-2 py-0.5 text-xs font-medium select-none;
+
+    color: var(--badge-color);
+    background-color: var(--badge-background);
+
+    &.secondary {
+      --badge-color: var(--color-zinc-600);
+      --badge-background: var(--color-zinc-200);
+    }
+
+    &.success {
+      --badge-color: var(--color-green-700);
+      --badge-background: var(--color-green-100);
+    }
+
+    &.info {
+      --badge-color: var(--color-sky-700);
+      --badge-background: var(--color-sky-100);
+    }
+
+    &.warn {
+      --badge-color: var(--color-amber-700);
+      --badge-background: var(--color-amber-100);
+    }
+
+    &.help {
+      --badge-color: var(--color-purple-700);
+      --badge-background: var(--color-purple-100);
+    }
+
+    &.danger {
+      --badge-color: var(--color-red-700);
+      --badge-background: var(--color-red-100);
+    }
+  }
+}
