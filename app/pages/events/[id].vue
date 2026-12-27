@@ -54,10 +54,17 @@ const router = useRouter();
       </div>
 
       <div class="flex flex-col gap-2 p-3 bg-white rounded-xl">
-        <p class="font-semibold text-lg">Event Crew</p>
+        <div class="flex items-center justify-between">
+          <p class="font-semibold text-lg">Event Crew</p>
+          <EventDialogCreatePosition>
+            <template #trigger="{ openDialog }">
+              <button class="btn size-7 p-0 rounded-full" @click="openDialog">
+                <span class="icon-[tabler--plus]"></span>
+              </button>
+            </template>
+          </EventDialogCreatePosition>
+        </div>
         <hr />
-        <CrewPositionGroup />
-        <CrewPositionGroup />
         <CrewPositionGroup />
       </div>
     </div>
