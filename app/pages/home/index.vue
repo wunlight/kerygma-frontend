@@ -22,11 +22,7 @@ definePageMeta({
     <div class="flex-1 min-h-0 overflow-y-auto no-scrollbar">
       <div class="sticky top-0 z-0 flex flex-col gap-4.5">
         <div class="flex items-center justify-between px-4.5">
-          <p class="font-bold text-xl">Serving Schedule</p>
-          <button class="btn link secondary">
-            <span>See All</span>
-            <span class="icon-[tabler--arrow-narrow-right] text-lg"></span>
-          </button>
+          <p class="font-semibold text-xl">Serving Schedule</p>
         </div>
 
         <div class="shrink-0 flex gap-3 px-4.5 overflow-x-auto no-scrollbar">
@@ -39,7 +35,7 @@ definePageMeta({
           <div class="w-20 h-2 bg-slate-300 rounded-full"></div>
         </div>
         <div class="flex items-center justify-between px-4.5">
-          <p class="font-bold text-xl">Upcoming Events</p>
+          <p class="font-semibold text-xl">Upcoming Events</p>
           <NuxtLink to="/events">
             <button class="btn link secondary">
               <span>See All</span>
