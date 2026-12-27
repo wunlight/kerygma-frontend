@@ -28,7 +28,7 @@
       --btn-soft-color: var(--color-zinc-200);
       --btn-color: var(--color-zinc-700);
       --btn-background: var(--color-zinc-200);
-      --btn-hover-background: var(--color-zinc-300);
+      --btn-hover-background: var(--color-zinc-100);
       --btn-border-color: var(--color-zinc-300);
     }
 

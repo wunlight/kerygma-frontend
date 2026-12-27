@@ -5,21 +5,22 @@ const router = useRouter();
 <template>
   <div class="flex flex-col h-svh bg-slate-100">
     <div class="flex items-center gap-3 px-4.5 py-3 bg-white">
-      <button class="btn shrink-0 px-0 py-0 size-10 rounded-full" @click="router.back">
+      <button class="btn shrink-0 p-0 size-10 rounded-full" @click="router.back">
         <span class="icon-[tabler--arrow-left] text-xl"></span>
       </button>
       <p class="font-semibold text-xl">Event Details</p>
+      <EventDialogUpdate>
+        <template #trigger="{ openDialog }">
+          <button class="btn ml-auto p-0 size-10 rounded-full" @click="openDialog">
+            <span class="icon-[tabler--edit] text-2xl"></span>
+          </button>
+        </template>
+      </EventDialogUpdate>
     </div>
 
     <div class="flex flex-col gap-4.5 px-4.5 py-6 h-full overflow-y-auto">
       <div class="flex gap-3 w-full">
-        <div
-          class="flex flex-col justify-center px-4.5 h-full text-center text-white bg-slate-800 rounded-lg"
-        >
-          <p class="font-medium uppercase">Dec</p>
-          <p class="font-medium text-2xl">24</p>
-        </div>
-        <div class="flex flex-col overflow-hidden">
+        <div class="flex flex-col w-full overflow-hidden">
           <p class="font-semibold text-xl truncate">Ibadah Malam Natal</p>
           <p class="flex items-center gap-1 text-slate-500">
             <span class="shrink-0 icon-[tabler--clock]"></span>
@@ -29,6 +30,12 @@ const router = useRouter();
             <span class="shrink-0 icon-[tabler--map-pin]"></span>
             <span class="truncate">Gepekris Kelapa Kampit</span>
           </p>
+        </div>
+        <div
+          class="flex flex-col justify-center px-4.5 h-full text-center text-white bg-slate-800 rounded-lg"
+        >
+          <p class="font-medium uppercase">Dec</p>
+          <p class="font-medium text-2xl">24</p>
         </div>
       </div>
 

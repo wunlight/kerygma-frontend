@@ -4,6 +4,7 @@
 
 @import "./button.css";
 @import "./badge.css";
+@import "./form.css";
 
 @plugin '@iconify/tailwind4';
 

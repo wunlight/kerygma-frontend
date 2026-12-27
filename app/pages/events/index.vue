@@ -9,7 +9,7 @@ const activeFilter = ref<EventFilter>("upcoming");
 </script>
 
 <template>
-  <div class="flex flex-col min-h-0 h-full bg-slate-100">
+  <div class="relative flex flex-col min-h-0 h-full bg-slate-100">
     <div class="flex gap-1.5 px-4.5 py-3">
       <button
         class="btn"
@@ -58,6 +58,16 @@ const activeFilter = ref<EventFilter>("upcoming");
         </div>
       </div>
       <EventCard />
+    </div>
+
+    <div class="absolute right-4 bottom-4">
+      <EventDialogCreate>
+        <template #trigger="{ openDialog }">
+          <button class="btn large info size-14 p-0 rounded-full" @click="openDialog">
+            <span class="icon-[tabler--plus] text-3xl"></span>
+          </button>
+        </template>
+      </EventDialogCreate>
     </div>
   </div>
 </template>
