@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { format } from "date-fns";
+
 definePageMeta({
   alias: ["/"],
   layout: "main",
@@ -9,8 +11,8 @@ definePageMeta({
   <div class="flex flex-col h-full bg-slate-100">
     <div class="flex items-center justify-between px-4.5 py-6">
       <div class="flex flex-col gap-0.5 w-full max-w-48 overflow-hidden">
-        <p class="font-semibold text-xl truncate">Hi, John Doe</p>
-        <p class="text-sm text-slate-500">Fri, 25 Dec 2026</p>
+        <p class="font-semibold text-lg truncate">Hi, John Doe</p>
+        <p class="text-sm text-slate-500 truncate">{{ format(new Date(), "EEE, d MMM yyyy") }}</p>
       </div>
       <div class="shrink-0 grid place-content-center size-12 bg-slate-200 rounded-full">
         <span class="icon-[tabler--user] text-lg"></span>
@@ -20,7 +22,7 @@ definePageMeta({
     <div class="flex-1 min-h-0 overflow-y-auto no-scrollbar">
       <div class="sticky top-0 z-0 flex flex-col gap-4.5">
         <div class="flex items-center justify-between px-4.5">
-          <p class="font-semibold text-2xl">Serving Schedule</p>
+          <p class="font-bold text-xl">Serving Schedule</p>
           <button class="btn link secondary">
             <span>See All</span>
             <span class="icon-[tabler--arrow-narrow-right] text-lg"></span>
@@ -32,12 +34,12 @@ definePageMeta({
         </div>
       </div>
 
-      <div class="relative z-10 flex flex-col mt-6 h-full bg-white rounded-t-xl">
-        <div class="flex justify-center py-3">
+      <div class="relative z-10 flex flex-col gap-3 mt-6 pt-3 h-full bg-white rounded-t-xl">
+        <div class="flex pointer-fine:hidden justify-center">
           <div class="w-20 h-2 bg-slate-300 rounded-full"></div>
         </div>
         <div class="flex items-center justify-between px-4.5">
-          <p class="font-semibold text-2xl">Upcoming Events</p>
+          <p class="font-bold text-xl">Upcoming Events</p>
           <NuxtLink to="/events">
             <button class="btn link secondary">
               <span>See All</span>
@@ -45,7 +47,9 @@ definePageMeta({
             </button>
           </NuxtLink>
         </div>
-        <div class="flex flex-col gap-3 px-4.5 h-full overflow-y-auto no-scrollbar"></div>
+        <div class="flex flex-col gap-3 px-4.5 h-full overflow-y-auto no-scrollbar">
+          <EventCard />
+        </div>
       </div>
     </div>
   </div>

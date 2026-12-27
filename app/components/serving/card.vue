@@ -1,6 +1,6 @@
 <template>
   <div
-    class="flex flex-col gap-3 p-3 w-60 bg-white rounded-xl active:scale-95 transition-all duration-200"
+    class="flex flex-col gap-3 p-3 w-60 bg-white rounded-xl active:scale-95 transition-all duration-200 cursor-pointer"
   >
     <div class="flex justify-between">
       <span class="badge warn">Need Response</span>
